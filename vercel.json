@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/api/jsonbin", "destination": "/api/jsonbin.js" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
